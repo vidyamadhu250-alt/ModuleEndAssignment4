@@ -1,0 +1,20 @@
+{
+  "name": "moduleendassignment4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {"test:bdd": "cucumber-js"},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "exceljs": "^4.4.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0"
+  }
+}
