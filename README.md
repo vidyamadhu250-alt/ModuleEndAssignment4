@@ -94,4 +94,15 @@ npx playwright show-report
 
 **Vidya**
 
-Playwright Automation Testing Project
+
+Playwright Automation – Part Assignment 6
+
+Project Overview
+
+This repository contains Playwright automation testing assignments covering web application testing, API testing, test data generation, Page Object Model (POM), and BDD using Cucumber.
+
+POST Booking API automation 
+Dynamic test data using Faker 
+Date handling using Luxon 
+API response validation 
+Command to run the test: npx playwright test tests/apiPost.spec.js --project=chromium
